@@ -1,4 +1,4 @@
-### Hi, I'm Shobhit Kumar
+![Shobhit Kumar — IIT Delhi](assets/header.svg)
 
 Dual Degree Chemical Engineering student at **IIT Delhi** building **Agentic AI & RAG systems**, **Vision-Language Models**, **full-stack software**, and **AI-automated engineering tools**.
 
@@ -8,23 +8,22 @@ Dual Degree Chemical Engineering student at **IIT Delhi** building **Agentic AI 
 
 | Project | Focus & Technical Impact | Stack |
 | :--- | :--- | :--- |
-| **[AUreka AI Banking Assistant](https://github.com/Shobhit-2510/AUreka-Hackathon-by-AU-Bank)** | Multilingual (EN/HI/Hinglish) banking assistant shipped as an npm Shadow DOM Web Component (`aureka-ai-assistant`) with OpenSearch Hybrid RAG. | `Python` `OpenSearch` `Web Components` |
-| **[PLE Agent Harness](https://github.com/Shobhit-2510/ple-agent-harness-submission)** | Autonomous agent harness built for Google's Physical-Engineering's Last Exam (PLE) benchmark on Kaggle. | `C++` `Agentic AI` |
-| **[LCA ChatBot](https://github.com/Shobhit-2510/LCA-ChatBot)** | RAG + Knowledge Graph assistant for Life Cycle Assessment delivering cited answers and automated ISO 14067 carbon footprint PDF reports. | `Python` `RAG` `Knowledge Graph` |
-| **[Multi-Agent LLM Research System](https://github.com/Shobhit-2510/Multi-Agent-LLM-Research-System-on-LangGraph)** | Multi-agent research workflow orchestrated with LangGraph for automated inquiry and synthesis. | `Python` `LangGraph` `LLMs` |
-| **[Multimodal Medical Imaging VLM](https://github.com/Shobhit-2510/Model-Training-for-Multimodal-Medical-Imaging)** | Training and evaluation pipeline for multimodal vision-language modeling on medical imaging data. | `Python` `Jupyter` `Multimodal ML` |
-| **[Route Planner](https://github.com/Shobhit-2510/Cost-Optimized-Time-Constrained-Route-Planner)** | Cost-optimized, time-constrained route planning application balancing travel budget and schedule constraints. | `JavaScript` `Algorithms` |
+| **[AUreka AI Banking Assistant](https://github.com/Shobhit-2510/AUreka-Hackathon-by-AU-Bank)** | Hybrid RAG + SQL banking assistant & embeddable Web Component widget | Python, FastAPI, OpenSearch, React 19, Vite 6, Azure |
+| **[LCA-ChatBot](https://github.com/Shobhit-2510/LCA-ChatBot)** | Automated Life Cycle Assessment via RAG & Knowledge Graphs | Python, Streamlit, ChromaDB, Knowledge Graphs, Docker |
+| **[Multimodal Medical VLM](https://github.com/Shobhit-2510/Model-Training-for-Multimodal-Medical-Imaging)** | Fine-tuning & aligning VLMs (PaliGemma, Qwen2.5-VL, LLaVA-Med) on medical imaging | PyTorch, Transformers, PEFT, TRL, JAX/Flax, TensorFlow |
+| **[Multi-Agent LLM Research System](https://github.com/Shobhit-2510/Multi-Agent-LLM-Research-System-on-LangGraph)** | Stateful multi-agent research workflow with structured outputs & automated synthesis | Python, LangGraph, LiteLLM, Pydantic, Pytest |
+| **[Route Planner](https://github.com/Shobhit-2510/Cost-Optimized-Time-Constrained-Route-Planner)** | Full-stack cost-optimized, time-constrained multi-stop itinerary planner | Next.js 15, React 19, Tailwind CSS, MongoDB, Leaflet, Gemini AI |
 
 ---
 
 #### Tech Stack
 
-* **Languages:** Python, C++, JavaScript, SQL, HTML/CSS
-* **AI/ML & LLM Systems:** Agentic AI, LangGraph, Hybrid RAG, Knowledge Graphs, Vision-Language Models, OpenSearch
-* **Engineering & Tooling:** Web Components, npm, Jupyter, Git/GitHub, Process & LCA Automation
+* **Languages:** Python, JavaScript, C++, SQL, HTML/CSS
+* **AI/ML & LLM Systems:** PyTorch, Hugging Face Transformers, PEFT, TRL, JAX, Flax, Optax, TensorFlow, Keras, TensorBoard, LangGraph, LiteLLM, Hybrid RAG, OpenSearch, ChromaDB, Knowledge Graphs, Google Gemini AI
+* **Full-Stack & Tooling:** FastAPI, Next.js 15, React 19, Vite 6, Tailwind CSS, Streamlit, Web Components, MongoDB, Leaflet, Pydantic, Pytest, Docker, Azure Container Apps, GitHub Actions
 
 ---
 
 #### Connect
 
-[Portfolio](https://shobhit-2510.github.io/) · [LinkedIn](https://www.linkedin.com/in/shobhit-kumar-iitd)
+**[Portfolio](https://shobhit-2510.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/shobhit-kumar-iitd)**
