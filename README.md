@@ -26,4 +26,4 @@ Dual Degree Chemical Engineering student at **IIT Delhi** building **Agentic AI 
 
 #### Connect
 
-**[Portfolio](https://shobhit-2510.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/shobhit-kumar-iitd)**
+[![Portfolio](https://img.shields.io/badge/Portfolio-shobhit--2510.github.io-0F172A?style=flat-square&logo=githubpages&logoColor=white)](https://shobhit-2510.github.io/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Shobhit%20Kumar-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shobhit-kumar-iitd)
