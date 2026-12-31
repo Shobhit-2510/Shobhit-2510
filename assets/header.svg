@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 130" width="100%" role="img" aria-label="Shobhit Kumar — IIT Delhi | Agentic AI, RAG, Vision-Language Models &amp; Full-Stack Systems">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#818cf8" />
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="898" height="128" rx="14" fill="url(#bg)" stroke="#334155" stroke-width="1.5" />
+  <rect x="32" y="28" width="56" height="4" rx="2" fill="url(#accent)" />
+  <text x="32" y="66" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700">Shobhit Kumar — IIT Delhi</text>
+  <text x="32" y="98" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500">Agentic AI, RAG, Vision-Language Models &amp; Full-Stack Systems</text>
+</svg>
